@@ -1,0 +1,112 @@
+/* =============================
+   Global Styles
+   ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* =============================
+   Header with Flexbox
+   ============================= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #1e3a8a;
+  color: #fff;
+}
+
+.logo {
+  font-size: 1.5rem;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* =============================
+   Hero Section
+   ============================= */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #f1f5f9;
+}
+
+/* =============================
+   Grid Section
+   ============================= */
+.grid-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.grid-item {
+  background: #e0f2fe;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* =============================
+   Footer
+   ============================= */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #1e3a8a;
+  color: #fff;
+}
+
+/* =============================
+   Media Queries for Responsiveness
+   ============================= */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .grid-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+
+  .grid-section {
+    grid-template-columns: 1fr;
+  }
+}
